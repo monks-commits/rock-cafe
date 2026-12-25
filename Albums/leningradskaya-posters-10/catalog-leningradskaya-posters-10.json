@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "location": "leningradskaya",
+  "category": "posters",
+  "album": "10",
+  "caption": "",
+  "items": [
+    {
+      "file": "posters/10/full/0001-g2w5d6mbf_0.webp",
+      "thumb": "posters/10/thumbs/0001-g2w5d6mbf_0.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/G2W5D6mbf_0.jpg",
+      "width": 430,
+      "height": 608,
+      "thumbBytes": 23396,
+      "fullBytes": 49916
+    },
+    {
+      "file": "posters/10/full/0002-kljly4no-la.webp",
+      "thumb": "posters/10/thumbs/0002-kljly4no-la.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/KLjLY4NO-LA.jpg",
+      "width": 427,
+      "height": 604,
+      "thumbBytes": 24500,
+      "fullBytes": 58540
+    },
+    {
+      "file": "posters/10/full/0003-orvzhiil1yq.webp",
+      "thumb": "posters/10/thumbs/0003-orvzhiil1yq.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/ORVZHIiL1YQ.jpg",
+      "width": 430,
+      "height": 552,
+      "thumbBytes": 17986,
+      "fullBytes": 32254
+    },
+    {
+      "file": "posters/10/full/0004-qwerty78.webp",
+      "thumb": "posters/10/thumbs/0004-qwerty78.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/qwerty78.jpg",
+      "width": 430,
+      "height": 323,
+      "thumbBytes": 19834,
+      "fullBytes": 27144
+    },
+    {
+      "file": "posters/10/full/0005-rotfront_a2_print_cmyk.webp",
+      "thumb": "posters/10/thumbs/0005-rotfront_a2_print_cmyk.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/rotfront_A2_print_CMYK.jpg",
+      "width": 1130,
+      "height": 1600,
+      "thumbBytes": 23254,
+      "fullBytes": 206090
+    },
+    {
+      "file": "posters/10/full/0006-y6gra_bxveo.webp",
+      "thumb": "posters/10/thumbs/0006-y6gra_bxveo.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/y6gra_BXVEo.jpg",
+      "width": 759,
+      "height": 1065,
+      "thumbBytes": 26874,
+      "fullBytes": 151488
+    },
+    {
+      "file": "posters/10/full/0007-yfayfa.webp",
+      "thumb": "posters/10/thumbs/0007-yfayfa.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/yfayfa.jpg",
+      "width": 913,
+      "height": 1294,
+      "thumbBytes": 22360,
+      "fullBytes": 194194
+    },
+    {
+      "file": "posters/10/full/0008-zwggma3h5ki.webp",
+      "thumb": "posters/10/thumbs/0008-zwggma3h5ki.webp",
+      "type": "image",
+      "caption": "",
+      "original": "10/ZWGgma3H5kI.jpg",
+      "width": 427,
+      "height": 604,
+      "thumbBytes": 10932,
+      "fullBytes": 23562
+    }
+  ]
+}

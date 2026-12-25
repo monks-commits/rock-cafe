@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "location": "geroev",
+  "category": "interior",
+  "album": "bogdana",
+  "caption": "",
+  "items": [
+    {
+      "file": "interior/bogdana/full/0001-1.webp",
+      "thumb": "interior/bogdana/thumbs/0001-1.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/1.jpg",
+      "width": 960,
+      "height": 960,
+      "thumbBytes": 23266,
+      "fullBytes": 89872
+    },
+    {
+      "file": "interior/bogdana/full/0002-2.webp",
+      "thumb": "interior/bogdana/thumbs/0002-2.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/2.jpg",
+      "width": 960,
+      "height": 960,
+      "thumbBytes": 15078,
+      "fullBytes": 61516
+    },
+    {
+      "file": "interior/bogdana/full/0003-photo_2026-12-15_14-27-17.webp",
+      "thumb": "interior/bogdana/thumbs/0003-photo_2026-12-15_14-27-17.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-17.jpg",
+      "width": 648,
+      "height": 486,
+      "thumbBytes": 25384,
+      "fullBytes": 64982
+    },
+    {
+      "file": "interior/bogdana/full/0004-photo_2026-12-15_14-27-33.webp",
+      "thumb": "interior/bogdana/thumbs/0004-photo_2026-12-15_14-27-33.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-33.jpg",
+      "width": 648,
+      "height": 486,
+      "thumbBytes": 9916,
+      "fullBytes": 24904
+    },
+    {
+      "file": "interior/bogdana/full/0005-photo_2026-12-15_14-27-38.webp",
+      "thumb": "interior/bogdana/thumbs/0005-photo_2026-12-15_14-27-38.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-38.jpg",
+      "width": 848,
+      "height": 636,
+      "thumbBytes": 29848,
+      "fullBytes": 126452
+    },
+    {
+      "file": "interior/bogdana/full/0006-photo_2026-12-15_14-27-42.webp",
+      "thumb": "interior/bogdana/thumbs/0006-photo_2026-12-15_14-27-42.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-42.jpg",
+      "width": 960,
+      "height": 540,
+      "thumbBytes": 10432,
+      "fullBytes": 51390
+    },
+    {
+      "file": "interior/bogdana/full/0007-photo_2026-12-15_14-27-47.webp",
+      "thumb": "interior/bogdana/thumbs/0007-photo_2026-12-15_14-27-47.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-47.jpg",
+      "width": 648,
+      "height": 486,
+      "thumbBytes": 15338,
+      "fullBytes": 37712
+    },
+    {
+      "file": "interior/bogdana/full/0008-photo_2026-12-15_14-27-52.webp",
+      "thumb": "interior/bogdana/thumbs/0008-photo_2026-12-15_14-27-52.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-52.jpg",
+      "width": 960,
+      "height": 540,
+      "thumbBytes": 10314,
+      "fullBytes": 56548
+    },
+    {
+      "file": "interior/bogdana/full/0009-photo_2026-12-15_14-27-56.webp",
+      "thumb": "interior/bogdana/thumbs/0009-photo_2026-12-15_14-27-56.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/photo_2026-12-15_14-27-56.jpg",
+      "width": 960,
+      "height": 540,
+      "thumbBytes": 10704,
+      "fullBytes": 53376
+    }
+  ]
+}

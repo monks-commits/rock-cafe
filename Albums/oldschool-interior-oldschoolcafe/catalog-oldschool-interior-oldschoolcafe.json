@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "location": "oldschool",
+  "category": "interior",
+  "album": "oldschoolcafe",
+  "caption": "",
+  "items": [
+    {
+      "file": "interior/oldschoolcafe/full/0001-1.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0001-1.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/1.jpg",
+      "width": 1600,
+      "height": 443,
+      "thumbBytes": 9734,
+      "fullBytes": 79276
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0002-43592910_278709606099417_3537842627040772096_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0002-43592910_278709606099417_3537842627040772096_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/43592910_278709606099417_3537842627040772096_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 22772,
+      "fullBytes": 166910
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0003-43663415_278709246099453_1062230053221302272_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0003-43663415_278709246099453_1062230053221302272_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/43663415_278709246099453_1062230053221302272_n.jpg",
+      "width": 1102,
+      "height": 1600,
+      "thumbBytes": 21090,
+      "fullBytes": 177920
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0004-43674082_1899523193689863_4257871319867064320_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0004-43674082_1899523193689863_4257871319867064320_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/43674082_1899523193689863_4257871319867064320_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 24858,
+      "fullBytes": 185188
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0005-43691872_278709656099412_3289945880743903232_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0005-43691872_278709656099412_3289945880743903232_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/43691872_278709656099412_3289945880743903232_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 21334,
+      "fullBytes": 175632
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0006-43738834_511128236034248_4763037461892825088_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0006-43738834_511128236034248_4763037461892825088_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/43738834_511128236034248_4763037461892825088_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 21722,
+      "fullBytes": 173366
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0007-44813413_345263172902216_7674591965035364352_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0007-44813413_345263172902216_7674591965035364352_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/44813413_345263172902216_7674591965035364352_n.jpg",
+      "width": 1240,
+      "height": 1600,
+      "thumbBytes": 26520,
+      "fullBytes": 203110
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0008-44813438_250987552263118_2067448637541056512_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0008-44813438_250987552263118_2067448637541056512_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/44813438_250987552263118_2067448637541056512_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 25018,
+      "fullBytes": 233588
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0009-44838396_278709069432804_7314824729565593600_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0009-44838396_278709069432804_7314824729565593600_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/44838396_278709069432804_7314824729565593600_n.jpg",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 24396,
+      "fullBytes": 223046
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0010-44924741_278709869432724_4160075223774789632_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0010-44924741_278709869432724_4160075223774789632_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/44924741_278709869432724_4160075223774789632_n.jpg",
+      "width": 1275,
+      "height": 1600,
+      "thumbBytes": 21338,
+      "fullBytes": 187770
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0011-44934001_193053481591768_5365218196351614976_n.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0011-44934001_193053481591768_5365218196351614976_n.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/44934001_193053481591768_5365218196351614976_n.jpg",
+      "width": 1600,
+      "height": 1122,
+      "thumbBytes": 22448,
+      "fullBytes": 169300
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0012-dsc06754.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0012-dsc06754.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/DSC06754.JPG",
+      "width": 1200,
+      "height": 1600,
+      "thumbBytes": 21788,
+      "fullBytes": 211486
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0013-dsc06756.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0013-dsc06756.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/DSC06756.JPG",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 22004,
+      "fullBytes": 205658
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0014-dsc06768.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0014-dsc06768.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/DSC06768.JPG",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 19816,
+      "fullBytes": 197698
+    },
+    {
+      "file": "interior/oldschoolcafe/full/0015-dsc06775.webp",
+      "thumb": "interior/oldschoolcafe/thumbs/0015-dsc06775.webp",
+      "type": "image",
+      "caption": "",
+      "original": "Новая папка/DSC06775.JPG",
+      "width": 1600,
+      "height": 1200,
+      "thumbBytes": 22096,
+      "fullBytes": 218186
+    }
+  ]
+}
